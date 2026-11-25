@@ -1,0 +1,85 @@
+---
+title: "Technicals"
+description: "Where each name sits in its trend on three horizons, which ones carry downtrend risk, and what changed this week — a map of the tape, not a list of buy signals."
+---
+
+The [Technicals page](https://auramarkets.io/technicals) (nav: **Equities → Technicals**) answers four questions for every covered name and for the market: what is the trend on each horizon, is the name leading or lagging, is volume confirming, and what just changed.
+
+It is built once a day from the close. Every panel is removable and reorderable from the **Layout** button.
+
+## What this page is not
+
+Before building it we tested the classic chart signals on our own data: the 1,000 most-traded US stocks as of November 2021, followed for five years whether or not they survived. Entering Stage 2, the golden cross, relative strength crossing zero, a pullback to a rising 50-day, the 50-day reclaimed — **none beat the average stock over the next week, month or quarter, and most did slightly worse.**
+
+What the stage did separate was **risk**. Share of three-month outcomes that were a further loss of 20% or more:
+
+| | All names | Stage 1 | Stage 2 | Stage 3 | Stage 4 |
+|---|---|---|---|---|---|
+| Fell 20%+ within 3 months | 10% | 11% | 8% | 7% | 14% |
+
+So the page reports **states and changes of state**. It does not issue alerts that claim an edge. The test is one five-year window that begins at a market peak; treat the figures as a description of that window.
+
+## The stage
+
+Each name is in one of four stages, read from its 30-week (150-day) average:
+
+| Stage | Meaning | Rule |
+|---|---|---|
+| **1 · basing** | flat after a decline | neither trend holds, and the last trend was down (or there is no history) |
+| **2 · advancing** | uptrend | price above a rising 30-week average |
+| **3 · topping** | flat after an advance | neither trend holds, and the last trend was up |
+| **4 · declining** | downtrend | price below a falling 30-week average |
+
+Two details keep it honest:
+
+- **"Rising" is relative to the name.** The average counts as flat while its 20-day change is small next to the name's own volatility, so a calm index and a volatile small-cap are judged on the same footing.
+- **A change needs ten sessions.** A stage is replaced only after the new condition has held ten sessions in a row, in either direction. That is why a name can sit a little below a falling average and still read Stage 3 for a few days: the page is waiting for confirmation. A typical name changes stage two or three times a year.
+
+## The Market
+
+- **The read** — one state (UPTREND, TOPPING, DOWNTREND, BASING) from SPY's own stage, then the evidence: weeks in the stage, the share of S&P 500 members in Stage 2 and its four-week change, the share in Stage 4. When the index and its members disagree, the last clause says so.
+- **Index chips** — SPY, QQQ and IWM with stage, day change and relative strength.
+- **Four tiles** — the share of S&P 500 members in each stage, the change over four weeks, and that stage's measured three-month tail.
+
+## Stage Changes
+
+Every covered name that changed stage in the last five sessions, newest first. Click one to open its detail. These are facts about state, not trade signals.
+
+## Names
+
+| Column | What it is |
+|---|---|
+| **Stage** | the stage and the weeks spent in it |
+| **L · M · S** | three squares — long, mid and short horizon. Green up, red down, grey neither |
+| **RS** | Mansfield relative strength vs SPY: the name-to-SPY ratio against its own one-year average. Zero is in line; the arrow is the four-week direction |
+| **RSI** | RSI(14), Wilder. Amber at 70 and above, or 30 and below |
+| **RVol** | dollar volume against the prior 20-session average. Bold at 2× and above |
+| **52w high** | distance below the 52-week closing high |
+| **ATR%** | 14-day average true range as a share of price |
+| **Earn** | days to the next earnings report when within two weeks; amber within five |
+
+The three horizons:
+
+- **Long — up** when the name is in Stage 2 with relative strength above zero; **down** in Stage 4.
+- **Mid — up** above a rising 50-day average; **down** below a falling one.
+- **Short — up** when the close is above the 9-day EMA and the 9 is above the 21; **down** on the mirror.
+
+A name with all three up is **aligned**; the default sort puts aligned names first, then by relative strength.
+
+**Scope pills** — *My names* (your watchlists and holdings), *S&P 500*, *All covered*. **Filter pills** — Stage 2, Aligned, Stage 4, Changed. Click a column header to sort.
+
+Coverage is the S&P 500, the thematic-map stocks and every name on anyone's watchlist or portfolio. A name needs about eight months of history before it gets a stage; a freshly added name shows relative volume and ATR after roughly a month.
+
+## The detail drawer
+
+Click a row (the ticker text itself opens the standard chart pop-out).
+
+- **Read line** — stage first, then the evidence; an upcoming earnings date or unusually heavy volume is appended only when it clears its threshold.
+- **Chart** — Daily (one year, with the 50-day and 30-week averages) or Weekly (three years, with the 30-week average and a relative-strength pane underneath).
+- **Research** — when the name has recent pieces or tracked calls, a count and a link to its research page.
+- **Horizons** — the facts behind each of the three verdicts.
+- **Risk** — ATR, the distance of a 1.5× and 2× ATR stop, the distance to the 50-day and 30-week averages, average daily dollar volume, the next earnings date, and the measured three-month tail for the name's stage.
+
+## On Today
+
+A name of yours that changed stage at the last close carries a **STAGE 2**, **STAGE 3** or **STAGE 4** chip on [Today](/getting-started/today), next to the 52-week and 200-day chips. The market's own state is one of the "What changed" monitors, labelled **Trend**.

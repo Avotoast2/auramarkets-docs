@@ -60,6 +60,7 @@
               "indices/thematic-heatmap",
               "indices/factors",
               "indices/earnings-monitor",
+              "indices/technicals",
               "indices/ai-watch",
               "indices/fund-flows",
               "indices/volatility-tickers"
